@@ -1,0 +1,20 @@
+{
+  "allowed_yt_channels": [
+    "exp hub",
+    "next topper web"
+  ],
+  "safe_study_apps": [
+    "libreoffice",
+    "evince",
+    "okular",
+    "document viewer",
+    "code",
+    "terminal",
+    "pw.live",
+    "wikipedia"
+  ],
+  "channel_links": {
+    "exp hub": "https://www.youtube.com/@exphub10th",
+    "next topper web": "https://nexttoppers.com/private/live-classes"
+  }
+}
